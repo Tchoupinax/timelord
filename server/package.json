@@ -57,9 +57,9 @@
   "devDependencies": {
     "@swc/core": "1.16.22",
     "@types/archiver": "8.0.0",
-    "@types/node": "26.6.10",
+    "@types/node": "26.6.11",
     "@vitest/ui": "5.1",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "eslint-config-tchoupinax": "2.6.1",
     "node-modules-inspector": "2.7.0",
     "pino-pretty": "13.2.0",
