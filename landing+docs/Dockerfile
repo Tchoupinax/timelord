@@ -1,4 +1,4 @@
-FROM node:26.13.1 AS base
+FROM node:26.14.0 AS base
 ENV FORCE_COLOR=0
 RUN npm install -g corepack && corepack enable
 WORKDIR /opt/docusaurus
