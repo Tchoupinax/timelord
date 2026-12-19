@@ -1,4 +1,4 @@
-FROM node:26.14.0-alpine
+FROM node:26.15.0-alpine
 
 RUN addgroup -S -g 1001 timelord && \
     adduser -S -u 1001 -G timelord timelord
