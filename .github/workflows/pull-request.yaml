@@ -35,7 +35,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Autodetect labels 🔍
-      uses: tchoupinax/repo-config/shared-actions/steps/dx/automatically-apply-labels@a9365b7dea332dfa67e1f5c1b861f6ae147111f3 # v0
+      uses: tchoupinax/repo-config/shared-actions/steps/dx/automatically-apply-labels@eea2c0c0d99fc7fbc294d16369a90b7e575a40cb # v0
       with:
         appId: ${{ secrets.DEPLOY_APP_ID }}
         privateKey: ${{ secrets.DEPLOY_APP_KEY }}
@@ -124,6 +124,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Check build success 🦫
-      uses: tchoupinax/repo-config/shared-actions/steps/golang/goreleaser-build-only@a9365b7dea332dfa67e1f5c1b861f6ae147111f3 # v0
+      uses: tchoupinax/repo-config/shared-actions/steps/golang/goreleaser-build-only@eea2c0c0d99fc7fbc294d16369a90b7e575a40cb # v0
       with:
         workingDirectory: agent
